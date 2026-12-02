@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "last_checked": "2026-12-01T02:15:52Z",
+  "last_checked": "2026-12-02T02:42:56Z",
   "catalog": [
     {
       "id": "d140",
@@ -7509,6 +7509,32 @@
   ],
   "events": [
     {
+      "id": "evt-fa3c2596e3cae12af2",
+      "kind": "new_listing",
+      "manufacturer": "IRnova",
+      "model": "Nerthus",
+      "detected_at": "2026-12-02T02:42:56Z",
+      "source_id": "irnova",
+      "source_url": "https://www.irnova.se/products/sxga-t2sl-lwir",
+      "listing_url": "https://www.irnova.se/products",
+      "band": null,
+      "specs": {
+        "width": 1280,
+        "height": 1024,
+        "megapixels": 1.311,
+        "pitch_um": 10.0,
+        "spectral_range": "3–9.5 µm",
+        "spectral_verification": "Manufacturer product page (auto-extracted; review)",
+        "technology": "T2SL",
+        "netd_mk": 30.0,
+        "metric_notes": "NETD from manufacturer page; verify optics/temperature conditions before comparison.",
+        "max_fps": 60.0
+      },
+      "record_id": null,
+      "review": "Auto-extracted. Manufacturer announcement date not confirmed. Verify datasheet.",
+      "status": "Unclassified candidate — review"
+    },
+    {
       "id": "evt-8d2d254dd71512602f",
       "kind": "new_listing",
       "manufacturer": "Gpixel",
@@ -7546,7 +7572,7 @@
       "url": "https://scdusa-ir.com/mwir/",
       "status": "ok",
       "entries": 15,
-      "last_ok": "2026-12-01T02:15:52Z",
+      "last_ok": "2026-12-02T02:42:56Z",
       "baseline_at": "2026-10-10T14:29:33Z"
     },
     {
@@ -7555,7 +7581,7 @@
       "url": "https://scdusa-ir.com/lwir/",
       "status": "ok",
       "entries": 5,
-      "last_ok": "2026-12-01T02:15:52Z",
+      "last_ok": "2026-12-02T02:42:56Z",
       "baseline_at": "2026-10-10T14:29:33Z"
     },
     {
@@ -7564,7 +7590,7 @@
       "url": "https://scdusa-ir.com/swir/",
       "status": "ok",
       "entries": 9,
-      "last_ok": "2026-12-01T02:15:52Z",
+      "last_ok": "2026-12-02T02:42:56Z",
       "baseline_at": "2026-10-10T14:29:33Z"
     },
     {
@@ -7573,7 +7599,7 @@
       "url": "https://www.lynred.com/products/1",
       "status": "ok",
       "entries": 20,
-      "last_ok": "2026-12-01T02:15:52Z",
+      "last_ok": "2026-12-02T02:42:56Z",
       "baseline_at": "2026-10-10T14:29:33Z"
     },
     {
@@ -7582,7 +7608,7 @@
       "url": "https://www.lynred.com/products/2",
       "status": "ok",
       "entries": 20,
-      "last_ok": "2026-12-01T02:15:52Z",
+      "last_ok": "2026-12-02T02:42:56Z",
       "baseline_at": "2026-10-10T14:29:33Z"
     },
     {
@@ -7591,7 +7617,7 @@
       "url": "https://www.lynred.com/products/3",
       "status": "ok",
       "entries": 3,
-      "last_ok": "2026-12-01T02:15:52Z",
+      "last_ok": "2026-12-02T02:42:56Z",
       "baseline_at": "2026-10-10T14:29:33Z"
     },
     {
@@ -7599,8 +7625,8 @@
       "manufacturer": "IRnova",
       "url": "https://www.irnova.se/products",
       "status": "ok",
-      "entries": 16,
-      "last_ok": "2026-12-01T02:15:52Z",
+      "entries": 17,
+      "last_ok": "2026-12-02T02:42:56Z",
       "baseline_at": "2026-10-10T14:29:33Z"
     },
     {
@@ -7609,7 +7635,7 @@
       "url": "https://www.gst-ir.net/products/uncooled-infrared-detectors/",
       "status": "ok",
       "entries": 12,
-      "last_ok": "2026-12-01T02:15:52Z",
+      "last_ok": "2026-12-02T02:42:56Z",
       "baseline_at": "2026-10-10T14:29:33Z"
     },
     {
@@ -7618,7 +7644,7 @@
       "url": "https://www.gst-ir.net/products/cooled-infrared-detectors/",
       "status": "ok",
       "entries": 12,
-      "last_ok": "2026-12-01T02:15:52Z",
+      "last_ok": "2026-12-02T02:42:56Z",
       "baseline_at": "2026-10-10T14:29:33Z"
     },
     {
@@ -7627,7 +7653,7 @@
       "url": "https://www.aim-ir.com/en/applications-products/security/modules.html",
       "status": "ok",
       "entries": 10,
-      "last_ok": "2026-12-01T02:15:52Z",
+      "last_ok": "2026-12-02T02:42:56Z",
       "baseline_at": "2026-10-10T14:29:33Z"
     },
     {
@@ -7636,7 +7662,7 @@
       "url": "https://new-imaging-technologies.com/product-category/swir-cameras/",
       "status": "ok",
       "entries": 8,
-      "last_ok": "2026-12-01T02:15:52Z",
+      "last_ok": "2026-12-02T02:42:56Z",
       "baseline_at": "2026-10-10T14:29:33Z"
     },
     {
@@ -7645,7 +7671,7 @@
       "url": "https://gpixel.com/en/product.html",
       "status": "ok",
       "entries": 45,
-      "last_ok": "2026-12-01T02:15:52Z",
+      "last_ok": "2026-12-02T02:42:56Z",
       "baseline_at": "2026-10-10T14:29:33Z"
     },
     {
@@ -7654,7 +7680,7 @@
       "url": "https://www.hamamatsu.com/eu/en/product/optical-sensors/image-sensor/ingaas-image-sensor/ingaas-area-image-sensor.html",
       "status": "ok",
       "entries": 20,
-      "last_ok": "2026-12-01T02:15:52Z",
+      "last_ok": "2026-12-02T02:42:56Z",
       "baseline_at": "2026-10-10T14:29:33Z"
     },
     {
@@ -7663,7 +7689,7 @@
       "url": "https://www.sony-semicon.com/en/products/is/industry/swir.html",
       "status": "ok",
       "entries": 4,
-      "last_ok": "2026-12-01T02:15:52Z",
+      "last_ok": "2026-12-02T02:42:56Z",
       "baseline_at": "2026-10-10T14:29:33Z"
     },
     {
@@ -7672,7 +7698,7 @@
       "url": "https://www.sony-semicon.com/en/products/is/industry/global-shutter.html",
       "status": "ok",
       "entries": 10,
-      "last_ok": "2026-12-01T02:15:52Z",
+      "last_ok": "2026-12-02T02:42:56Z",
       "baseline_at": "2026-10-10T14:44:32Z"
     },
     {
@@ -7681,7 +7707,7 @@
       "url": "https://oem.flir.com/en-150/categories/infrared-camera-cores/long-wave-infrared-lwir-uncooled-camera-modules/",
       "status": "ok",
       "entries": 11,
-      "last_ok": "2026-12-01T02:15:52Z",
+      "last_ok": "2026-12-02T02:42:56Z",
       "baseline_at": "2026-10-10T14:29:33Z"
     },
     {
@@ -7690,7 +7716,7 @@
       "url": "https://www.oem.flir.com/en-150/categories/oem-legacy-products/infrared-camera-cores/",
       "status": "ok",
       "entries": 4,
-      "last_ok": "2026-12-01T02:15:52Z",
+      "last_ok": "2026-12-02T02:42:56Z",
       "baseline_at": "2026-10-10T14:29:33Z"
     },
     {
@@ -7699,7 +7725,7 @@
       "url": "https://www.onsemi.com/solutions/industrial/industrial-automation/machine-vision",
       "status": "ok",
       "entries": 8,
-      "last_ok": "2026-12-01T02:15:52Z",
+      "last_ok": "2026-12-02T02:42:56Z",
       "baseline_at": "2026-11-10T19:47:03Z"
     },
     {
@@ -7708,7 +7734,7 @@
       "url": "https://www.swirvisionsystems.com/acuros-swir-camera/",
       "status": "ok",
       "entries": 7,
-      "last_ok": "2026-12-01T02:15:52Z",
+      "last_ok": "2026-12-02T02:42:56Z",
       "baseline_at": "2026-10-10T14:29:33Z"
     },
     {
@@ -7717,7 +7743,7 @@
       "url": "https://www.teledynevisionsolutions.com/categories/image-sensors/",
       "status": "ok",
       "entries": 17,
-      "last_ok": "2026-12-01T02:15:52Z",
+      "last_ok": "2026-12-02T02:42:56Z",
       "baseline_at": "2026-10-10T14:29:33Z"
     }
   ],
