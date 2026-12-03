@@ -21,7 +21,7 @@
       ],
       "initialized": true,
       "baseline_at": "2026-10-10T14:29:33Z",
-      "last_ok": "2026-12-02T02:42:56Z",
+      "last_ok": "2026-12-03T07:31:49Z",
       "last_error": null,
       "last_candidate_count": 15,
       "status": "ok"
@@ -36,7 +36,7 @@
       ],
       "initialized": true,
       "baseline_at": "2026-10-10T14:29:33Z",
-      "last_ok": "2026-12-02T02:42:56Z",
+      "last_ok": "2026-12-03T07:31:49Z",
       "last_error": null,
       "last_candidate_count": 5,
       "status": "ok"
@@ -55,7 +55,7 @@
       ],
       "initialized": true,
       "baseline_at": "2026-10-10T14:29:33Z",
-      "last_ok": "2026-12-02T02:42:56Z",
+      "last_ok": "2026-12-03T07:31:49Z",
       "last_error": null,
       "last_candidate_count": 9,
       "status": "ok"
@@ -85,7 +85,7 @@
       ],
       "initialized": true,
       "baseline_at": "2026-10-10T14:29:33Z",
-      "last_ok": "2026-12-02T02:42:56Z",
+      "last_ok": "2026-12-03T07:31:49Z",
       "last_error": null,
       "last_candidate_count": 20,
       "status": "ok"
@@ -117,7 +117,7 @@
       ],
       "initialized": true,
       "baseline_at": "2026-10-10T14:29:33Z",
-      "last_ok": "2026-12-02T02:42:56Z",
+      "last_ok": "2026-12-03T07:31:49Z",
       "last_error": null,
       "last_candidate_count": 20,
       "status": "ok"
@@ -132,7 +132,7 @@
       ],
       "initialized": true,
       "baseline_at": "2026-10-10T14:29:33Z",
-      "last_ok": "2026-12-02T02:42:56Z",
+      "last_ok": "2026-12-03T07:31:49Z",
       "last_error": null,
       "last_candidate_count": 3,
       "status": "ok"
@@ -159,7 +159,7 @@
       ],
       "initialized": true,
       "baseline_at": "2026-10-10T14:29:33Z",
-      "last_ok": "2026-12-02T02:42:56Z",
+      "last_ok": "2026-12-03T07:31:49Z",
       "last_error": null,
       "last_candidate_count": 17,
       "status": "ok"
@@ -181,7 +181,7 @@
       ],
       "initialized": true,
       "baseline_at": "2026-10-10T14:29:33Z",
-      "last_ok": "2026-12-02T02:42:56Z",
+      "last_ok": "2026-12-03T07:31:49Z",
       "last_error": null,
       "last_candidate_count": 12,
       "status": "ok"
@@ -203,7 +203,7 @@
       ],
       "initialized": true,
       "baseline_at": "2026-10-10T14:29:33Z",
-      "last_ok": "2026-12-02T02:42:56Z",
+      "last_ok": "2026-12-03T07:31:49Z",
       "last_error": null,
       "last_candidate_count": 12,
       "status": "ok"
@@ -223,7 +223,7 @@
       ],
       "initialized": true,
       "baseline_at": "2026-10-10T14:29:33Z",
-      "last_ok": "2026-12-02T02:42:56Z",
+      "last_ok": "2026-12-03T07:31:49Z",
       "last_error": null,
       "last_candidate_count": 10,
       "status": "ok"
@@ -241,7 +241,7 @@
       ],
       "initialized": true,
       "baseline_at": "2026-10-10T14:29:33Z",
-      "last_ok": "2026-12-02T02:42:56Z",
+      "last_ok": "2026-12-03T07:31:49Z",
       "last_error": null,
       "last_candidate_count": 8,
       "status": "ok"
@@ -296,7 +296,7 @@
       ],
       "initialized": true,
       "baseline_at": "2026-10-10T14:29:33Z",
-      "last_ok": "2026-12-02T02:42:56Z",
+      "last_ok": "2026-12-03T07:31:49Z",
       "last_error": null,
       "last_candidate_count": 45,
       "status": "ok"
@@ -326,7 +326,7 @@
       ],
       "initialized": true,
       "baseline_at": "2026-10-10T14:29:33Z",
-      "last_ok": "2026-12-02T02:42:56Z",
+      "last_ok": "2026-12-03T07:31:49Z",
       "last_error": null,
       "last_candidate_count": 20,
       "status": "ok"
@@ -340,7 +340,7 @@
       ],
       "initialized": true,
       "baseline_at": "2026-10-10T14:29:33Z",
-      "last_ok": "2026-12-02T02:42:56Z",
+      "last_ok": "2026-12-03T07:31:49Z",
       "last_error": null,
       "last_candidate_count": 4,
       "status": "ok"
@@ -362,7 +362,7 @@
       ],
       "initialized": true,
       "baseline_at": "2026-10-10T14:44:32Z",
-      "last_ok": "2026-12-02T02:42:56Z",
+      "last_ok": "2026-12-03T07:31:49Z",
       "last_candidate_count": 10
     },
     "flir_lwir": {
@@ -381,7 +381,7 @@
       ],
       "initialized": true,
       "baseline_at": "2026-10-10T14:29:33Z",
-      "last_ok": "2026-12-02T02:42:56Z",
+      "last_ok": "2026-12-03T07:31:49Z",
       "last_error": null,
       "last_candidate_count": 11,
       "status": "ok"
@@ -395,7 +395,7 @@
       ],
       "initialized": true,
       "baseline_at": "2026-10-10T14:29:33Z",
-      "last_ok": "2026-12-02T02:42:56Z",
+      "last_ok": "2026-12-03T07:31:49Z",
       "last_error": null,
       "last_candidate_count": 4,
       "status": "ok"
@@ -415,7 +415,7 @@
       ],
       "initialized": true,
       "baseline_at": "2026-11-10T19:47:03Z",
-      "last_ok": "2026-12-02T02:42:56Z",
+      "last_ok": "2026-12-03T07:31:49Z",
       "last_candidate_count": 8
     },
     "swir_vision": {
@@ -430,7 +430,7 @@
       ],
       "initialized": true,
       "baseline_at": "2026-10-10T14:29:33Z",
-      "last_ok": "2026-12-02T02:42:56Z",
+      "last_ok": "2026-12-03T07:31:49Z",
       "last_error": null,
       "last_candidate_count": 7,
       "status": "ok"
@@ -457,7 +457,7 @@
       ],
       "initialized": true,
       "baseline_at": "2026-10-10T14:29:33Z",
-      "last_ok": "2026-12-02T02:42:56Z",
+      "last_ok": "2026-12-03T07:31:49Z",
       "last_error": null,
       "last_candidate_count": 17,
       "status": "ok"
