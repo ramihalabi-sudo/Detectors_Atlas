@@ -21,7 +21,7 @@
       ],
       "initialized": true,
       "baseline_at": "2026-10-10T14:29:33Z",
-      "last_ok": "2026-12-18T22:03:07Z",
+      "last_ok": "2026-12-19T05:18:26Z",
       "last_error": null,
       "last_candidate_count": 15,
       "status": "ok"
@@ -36,7 +36,7 @@
       ],
       "initialized": true,
       "baseline_at": "2026-10-10T14:29:33Z",
-      "last_ok": "2026-12-18T22:03:07Z",
+      "last_ok": "2026-12-19T05:18:26Z",
       "last_error": null,
       "last_candidate_count": 5,
       "status": "ok"
@@ -55,7 +55,7 @@
       ],
       "initialized": true,
       "baseline_at": "2026-10-10T14:29:33Z",
-      "last_ok": "2026-12-18T22:03:07Z",
+      "last_ok": "2026-12-19T05:18:26Z",
       "last_error": null,
       "last_candidate_count": 9,
       "status": "ok"
@@ -85,7 +85,7 @@
       ],
       "initialized": true,
       "baseline_at": "2026-10-10T14:29:33Z",
-      "last_ok": "2026-12-18T22:03:07Z",
+      "last_ok": "2026-12-19T05:18:26Z",
       "last_error": null,
       "last_candidate_count": 20,
       "status": "ok"
@@ -118,7 +118,7 @@
       ],
       "initialized": true,
       "baseline_at": "2026-10-10T14:29:33Z",
-      "last_ok": "2026-12-18T22:03:07Z",
+      "last_ok": "2026-12-19T05:18:26Z",
       "last_error": null,
       "last_candidate_count": 20,
       "status": "ok"
@@ -133,7 +133,7 @@
       ],
       "initialized": true,
       "baseline_at": "2026-10-10T14:29:33Z",
-      "last_ok": "2026-12-18T22:03:07Z",
+      "last_ok": "2026-12-19T05:18:26Z",
       "last_error": null,
       "last_candidate_count": 3,
       "status": "ok"
@@ -160,7 +160,7 @@
       ],
       "initialized": true,
       "baseline_at": "2026-10-10T14:29:33Z",
-      "last_ok": "2026-12-18T22:03:07Z",
+      "last_ok": "2026-12-19T05:18:26Z",
       "last_error": null,
       "last_candidate_count": 17,
       "status": "ok"
@@ -182,7 +182,7 @@
       ],
       "initialized": true,
       "baseline_at": "2026-10-10T14:29:33Z",
-      "last_ok": "2026-12-18T22:03:07Z",
+      "last_ok": "2026-12-19T05:18:26Z",
       "last_error": null,
       "last_candidate_count": 12,
       "status": "ok"
@@ -204,7 +204,7 @@
       ],
       "initialized": true,
       "baseline_at": "2026-10-10T14:29:33Z",
-      "last_ok": "2026-12-18T22:03:07Z",
+      "last_ok": "2026-12-19T05:18:26Z",
       "last_error": null,
       "last_candidate_count": 12,
       "status": "ok"
@@ -224,7 +224,7 @@
       ],
       "initialized": true,
       "baseline_at": "2026-10-10T14:29:33Z",
-      "last_ok": "2026-12-18T22:03:07Z",
+      "last_ok": "2026-12-19T05:18:26Z",
       "last_error": null,
       "last_candidate_count": 10,
       "status": "ok"
@@ -242,7 +242,7 @@
       ],
       "initialized": true,
       "baseline_at": "2026-10-10T14:29:33Z",
-      "last_ok": "2026-12-18T22:03:07Z",
+      "last_ok": "2026-12-19T05:18:26Z",
       "last_error": null,
       "last_candidate_count": 8,
       "status": "ok"
@@ -297,7 +297,7 @@
       ],
       "initialized": true,
       "baseline_at": "2026-10-10T14:29:33Z",
-      "last_ok": "2026-12-18T22:03:07Z",
+      "last_ok": "2026-12-19T05:18:26Z",
       "last_error": null,
       "last_candidate_count": 45,
       "status": "ok"
@@ -327,7 +327,7 @@
       ],
       "initialized": true,
       "baseline_at": "2026-10-10T14:29:33Z",
-      "last_ok": "2026-12-18T22:03:07Z",
+      "last_ok": "2026-12-19T05:18:26Z",
       "last_error": null,
       "last_candidate_count": 20,
       "status": "ok"
@@ -341,7 +341,7 @@
       ],
       "initialized": true,
       "baseline_at": "2026-10-10T14:29:33Z",
-      "last_ok": "2026-12-18T22:03:07Z",
+      "last_ok": "2026-12-19T05:18:26Z",
       "last_error": null,
       "last_candidate_count": 4,
       "status": "ok"
@@ -363,7 +363,7 @@
       ],
       "initialized": true,
       "baseline_at": "2026-10-10T14:44:32Z",
-      "last_ok": "2026-12-18T22:03:07Z",
+      "last_ok": "2026-12-19T05:18:26Z",
       "last_candidate_count": 10
     },
     "flir_lwir": {
@@ -382,10 +382,10 @@
       ],
       "initialized": true,
       "baseline_at": "2026-10-10T14:29:33Z",
-      "last_ok": "2026-12-18T12:52:27Z",
-      "last_error": "HTTPError: 403 Client Error: Forbidden for url: https://oem.flir.com/en-150/categories/infrared-camera-cores/long-wave-infrared-lwir-uncooled-camera-modules/",
+      "last_ok": "2026-12-19T05:18:26Z",
+      "last_error": null,
       "last_candidate_count": 11,
-      "status": "error"
+      "status": "ok"
     },
     "flir_legacy": {
       "known_keys": [
@@ -396,10 +396,10 @@
       ],
       "initialized": true,
       "baseline_at": "2026-10-10T14:29:33Z",
-      "last_ok": "2026-12-18T12:52:27Z",
-      "last_error": "HTTPError: 403 Client Error: Forbidden for url: https://www.oem.flir.com/en-150/categories/oem-legacy-products/infrared-camera-cores/",
+      "last_ok": "2026-12-19T05:18:26Z",
+      "last_error": null,
       "last_candidate_count": 4,
-      "status": "error"
+      "status": "ok"
     },
     "onsemi_cmos": {
       "last_error": null,
@@ -416,7 +416,7 @@
       ],
       "initialized": true,
       "baseline_at": "2026-11-10T19:47:03Z",
-      "last_ok": "2026-12-18T22:03:07Z",
+      "last_ok": "2026-12-19T05:18:26Z",
       "last_candidate_count": 8
     },
     "swir_vision": {
@@ -431,7 +431,7 @@
       ],
       "initialized": true,
       "baseline_at": "2026-10-10T14:29:33Z",
-      "last_ok": "2026-12-18T22:03:07Z",
+      "last_ok": "2026-12-19T05:18:26Z",
       "last_error": null,
       "last_candidate_count": 7,
       "status": "ok"
@@ -458,10 +458,10 @@
       ],
       "initialized": true,
       "baseline_at": "2026-10-10T14:29:33Z",
-      "last_ok": "2026-12-18T12:52:27Z",
-      "last_error": "HTTPError: 403 Client Error: Forbidden for url: https://www.teledynevisionsolutions.com/categories/image-sensors/",
+      "last_ok": "2026-12-19T05:18:26Z",
+      "last_error": null,
       "last_candidate_count": 17,
-      "status": "error"
+      "status": "ok"
     }
   },
   "events": [
